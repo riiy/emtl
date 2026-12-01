@@ -69,7 +69,7 @@ jobs:
         with:
           name: documentation-mirror
           path: dist/docs/
-      - uses: peaceiris/actions-gh-pages@v3
+      - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ github.token }}
           publish_dir: dist/docs/
