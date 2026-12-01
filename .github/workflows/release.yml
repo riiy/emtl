@@ -41,7 +41,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/emtl-release-tools"
           cp ci/release_gate.py ci/audit_packages.py "$RUNNER_TEMP/emtl-release-tools/"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - run: python -m pip install packaging==26.3
@@ -89,7 +89,7 @@ jobs:
         with:
           ref: ${{ needs.validate-build.outputs.sha }}
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - run: python -m pip install packaging==26.3
@@ -132,7 +132,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/emtl-release-tools"
           cp ci/release_gate.py ci/audit_packages.py "$RUNNER_TEMP/emtl-release-tools/"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - run: python -m pip install packaging==26.3
