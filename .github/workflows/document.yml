@@ -28,7 +28,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/emtl-release-tools"
           cp ci/release_gate.py "$RUNNER_TEMP/emtl-release-tools/"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - run: python -m pip install packaging==26.3
