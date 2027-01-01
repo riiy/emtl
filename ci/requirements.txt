@@ -1,5 +1,5 @@
 virtualenv>=21.15.14
-pip>=26.3
+pip>=26.3.1
 setuptools>=84.2.1
 six>=1.17.0
 tox
