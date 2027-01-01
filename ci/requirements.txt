@@ -1,4 +1,4 @@
-virtualenv>=21.15.14
+virtualenv>=21.19.0
 pip>=26.3
 setuptools>=84.2.1
 six>=1.17.0
